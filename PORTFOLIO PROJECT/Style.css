@@ -1,0 +1,126 @@
+.bg-light{
+    background-color: rgb(53, 68, 81) !important;
+    /* background-color: white !important; */
+}
+
+.container-fluid a{
+    color: rgba(255, 255, 255, 0.849);
+    letter-spacing: 1px;
+    font-weight: bold;
+    /* color: #333; */
+}
+
+.navbar-brand{
+    font-size: 21px;
+    letter-spacing: 0px;
+    margin-left: 10%;
+}
+
+.navbar-nav{
+    margin-right: 12%;
+}
+
+.nav-item a{
+    font-size: 14px;
+    margin: 0px 3px;
+}
+
+.home-text{
+    width: 60%;
+    margin-left: 8% !important;
+}
+
+.home-text span{
+    color: rgb(59, 87, 112) !important ;
+    letter-spacing: 1px;
+}
+
+.home-profile{
+    width: 40%;
+}
+
+.btn{
+    border: 2px solid;
+    font-size: medium;
+    font-weight: bold;
+}
+
+.home-text p{
+    text-align: justify;
+}
+
+.home-profile i{
+    font-size: 250px;
+    color: rgb(53, 68, 81) !important;
+    cursor: pointer;
+    margin-left: 10%;
+}
+
+.heading{
+    color: rgb(59, 87, 112) !important ;
+    margin-left: 45%;
+}
+
+.para{
+    text-align: justify !important;
+    width: 35% !important;
+    margin-left: 32%;
+}
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.card img{
+    height: 300px;
+    /* width: 200px; */
+    object-fit: cover;
+    margin-top: 20px;
+}
+
+.contact{
+    margin-left: 42%;
+}
+
+.card-body{
+    color: rgb(53, 68, 81);
+}
+
+.mb-2 input{
+    font-size: 14px;
+    padding: 12px 40px;
+    width: 65%;
+    margin-left: 18%;
+}
+
+.mb-2 textarea{
+    width: 65%;
+    padding: 15px 35px;
+    margin-left: 18%;
+}
+
+.row{
+    gap: 7px;
+    padding: 0px 21px;
+}
+
+.col-md-3 a{
+    display: block;
+    margin: 15px 0px;
+    text-align: center;
+}
+
+.col-md-3 i{
+    margin: 0px 5px;
+}
+
+.icon{
+    padding-left: 40px;
+}
+
+.w-75 {
+    width: 90% !important;
+}
+
